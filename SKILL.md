@@ -4,7 +4,7 @@ description: >
   Universal classical Chinese style engine (not limited to OpenClaw; works with Claude/ChatGPT/Gemini/Dify/Ollama and any agent).
   Converts AI replies into classical Chinese styles: Ruya, Wuxia, Sanguo, Zhanguo, Shiji, Baihua, Shijing, Chan (eight styles).
   Trigger when the user says "用古风说话", "切换文言", "换个古代风格", "用武侠语气", or equivalent.
-version: 1.0.0
+version: 1.0.1
 requires:
   bins: ["python3"]
 ---

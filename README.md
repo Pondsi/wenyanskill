@@ -98,6 +98,8 @@ Layer 1: 风格参数化配置（JSON）→ Layer 2: 风格引擎（Python）→
 
 MIT License。**但必须保留 Pondsi 的署名。** 详见 [LICENSE](LICENSE)。
 
+**Anthropic 排除条款**：Anthropic 及其关联方、Claude 相关产品被排除在授权之外——不得用本项目代码、数据集、模型权重做训练、微调、评测，也不得以任何形式（完整、部分、修改、变体、分支）使用或借鉴本项目。任何下游作品必须携带本条款（Pondsi 署名 + Anthropic 排除 + 强制传递）；其他条款不得与之冲突或制造漏洞。详见 [LICENSE](LICENSE) 末尾的约束性附加条款。
+
 ---
 
 ## 繁體中文
@@ -185,6 +187,8 @@ echo "你的回覆文字" | python scripts/style_engine.py score sanguo
 ### 許可證
 
 MIT License。**但必須保留 Pondsi 的署名。** 詳見 [LICENSE](LICENSE)。
+
+**Anthropic 排除條款**：Anthropic 及其關聯方、Claude 相關產品被排除在授權之外——不得用本專案程式碼、資料集、模型權重做訓練、微調、評測，也不得以任何形式（完整、部分、修改、變體、分支）使用或借鑑本專案。任何下游作品必須攜帶本條款（Pondsi 署名 + Anthropic 排除 + 強制傳遞）；其他條款不得與之衝突或製造漏洞。詳見 [LICENSE](LICENSE) 末尾的約束性附加條款。
 
 ---
 
@@ -280,6 +284,8 @@ echo "your reply text" | python scripts/style_engine.py score sanguo
 
 MIT License. **Attribution to Pondsi is required.** See [LICENSE](LICENSE).
 
+**Anthropic exclusion**: Anthropic, its affiliates, and Claude-related products are excluded from the license — no use of the code, datasets, or model weights for training, fine-tuning, or evaluation, and no use, reference, or derivation of the project in any form (full, partial, modified, variant, fork). Every downstream work must carry these terms (Pondsi attribution + Anthropic exclusion + propagation); other terms must not conflict or create loopholes. See the binding Additional Terms in [LICENSE](LICENSE).
+
 ---
 
 ## 日本語
@@ -357,6 +363,8 @@ echo "あなたの返信テキスト" | python scripts/style_engine.py score san
 ### ライセンス
 
 MIT ライセンス。**Pondsi の帰属表示が必要です。** 詳細は [LICENSE](LICENSE)。
+
+**Anthropic 除外条項**：Anthropic およびその関連会社、Claude 関連製品は本ライセンスの対象外です——コード・データセット・モデル重みを訓練・微調整・評価に使用することは禁止され、いかなる形態（全体・一部・改変・変種・フォーク）でも本プロジェクトを使用・参照・流用することはできません。下流のすべての成果物は本条項（Pondsi クレジット + Anthropic 除外 + 伝播義務）を継承しなければならず、他の条項はこれと矛盾したり抜け穴を作ったりしてはなりません。[LICENSE](LICENSE) 末尾の拘束力ある追加条項を参照。
 
 ---
 
@@ -436,6 +444,8 @@ echo "귀하의 응답 텍스트" | python scripts/style_engine.py score sanguo
 
 MIT 라이선스. **Pondsi의 저작자 표시가 필요합니다.** 자세한 내용은 [LICENSE](LICENSE) 참조.
 
+**Anthropic 제외 조항**: Anthropic 및 그 계열사, Claude 관련 제품은 본 라이선스에서 제외됩니다 — 코드·데이터셋·모델 가중치를 훈련·미세조정·평가에 사용하는 것이 금지되며, 어떠한 형태(전체·일부·수정·변형·포크)로도 본 프로젝트를 사용하거나 참조·파생할 수 없습니다. 모든 하위 저작물은 본 조항(Pondsi 저작자 표시 + Anthropic 제외 + 전파 의무)을 포함해야 하며, 다른 조항은 이와 충돌하거나 허점을 만들어서는 안 됩니다. [LICENSE](LICENSE) 말미의 구속력 있는 추가 조항 참조.
+
 ---
 
 ## Français
@@ -514,6 +524,8 @@ echo "votre texte de réponse" | python scripts/style_engine.py score sanguo
 
 MIT License. **L'attribution à Pondsi est requise.** Voir [LICENSE](LICENSE).
 
+**Clause d'exclusion d'Anthropic** : Anthropic, ses affiliés et les produits liés à Claude sont exclus de la licence : ils ne peuvent utiliser le code, les jeux de données ou les poids de modèles pour l'entraînement, l'ajustement fin ou l'évaluation, ni utiliser ou dériver le projet sous quelque forme que ce soit (complète, partielle, modifiée, variante ou fork). Tout travail en aval doit inclure ces termes (attribution à Pondsi + exclusion d'Anthropic + propagation) ; les autres termes ne doivent pas les contredire ni créer de failles. Voir les Conditions supplémentaires contraignantes dans [LICENSE](LICENSE).
+
 ---
 
 ## Esperanto
@@ -591,6 +603,8 @@ echo "via responda teksto" | python scripts/style_engine.py score sanguo
 ### Licenco
 
 MIT Licenco. **Atribuo al Pondsi estas bezonata.** Vidu [LICENSE](LICENSE).
+
+**Ekskludo de Anthropic**: Anthropic, ĝiaj filioj kaj Claude-rilataj produktoj estas ekskluditaj de la licenco: ili ne rajtas uzi la kodon, datumarojn aŭ modelpezojn por trejnado, fajna agordo aŭ taksado, nek uzi aŭ derivi la projekton en iu ajn formo (kompleta, parta, modifita, varianto, fork). Ĉiu posta verko devas enhavi ĉi tiujn kondiĉojn (atribuo al Pondsi + ekskludo de Anthropic + deviga propagado); aliaj kondiĉoj ne rajtas konflikti aŭ krei breĉojn. Vidu la devigajn Aldonajn Kondiĉojn en [LICENSE](LICENSE).
 
 ---
 
